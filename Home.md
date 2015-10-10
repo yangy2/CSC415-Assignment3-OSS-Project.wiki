@@ -1,7 +1,9 @@
 Welcome to the CSC415-Assignment3-OSS-Project wiki!
 
 Yilin Yang
-Project Proposal
+
+**Project Proposal**
+
 This project has elected Option 2 as the project type of choice; to design and implement a computational solution to a perceived problem. The identified problem is the knowledge of programming for humanoid robots, or perhaps more appropriately, the lack of it. While computer programming has steadily consolidated itself as a well-known and reputable field, the general awareness and number of capable programmers for robotics is still fairly lacking and infant. Despite the incalculable benefits and revolutionary technologies that could emerge from greater understanding of such skills, humanoid robotic programming is still a field that is growing below potential. 
 
 This project intends to facilitate interest and study in this subject by developing a novel, educational application to teach keen programmers, engineers, and other enthusiasts the basics of how to program a small humanoid robot. The goal is to reduce barriers in entry to programming to encourage participation and enthusiasm. Specifically, this application to teach people how to code for a robot will be implemented on a robot. The NAO robot from Aldebaran has been selected as the candidate of choice for implementing such application. NAO is a programmable humanoid robot that is able to enact professional and commercially developed applications as well as operate semi-autonomously, making it a popular subject for research. 
@@ -13,7 +15,8 @@ To implement this, the NAO robot will be programmed using on their native OS: Na
 
 
 
-Proposed Algorithm
+**Proposed Algorithm**
+
 1.	The robot will determine programming language to give tutorial in.
 1.1	If the user is using Naoqi, the robot will give the tutorial in Naoqi.
 1.2	If the user is using Python, the robot will give the tutorial in Python.
@@ -32,9 +35,10 @@ Proposed Algorithm
 4.2	If the user does not complete the step, the robot will offer tips or suggestions.
 4.2.1	If the user identified as familiar with programming and asks for further help, the robot will switch to “newcomer-friendly” terminology.
 
-Use Case Diagram
+**Use Case Diagram**
  
-Open Source Licenses
+**Open Source Licenses**
+
 Several open source licenses exist to assist in legal distribution of released software. The most popular one, the GPL license, is strict on copyleft. It mandates that, in addition to including a copy of the license and copyright notice when distributing, access to source code must be permitted and any significant changes made to copies of the software must be documented and credited to the appropriate author. Beyond that, however, recipients are free to use the software in many ways, such as for commercial and private purposes, and to use it for patent applications. The main features restricted are liability and sublicensing. GPL licenses forbid holding the licenser responsible for damages incurred. Sublicenses may not be granted to anyone not included in the current license either. 
 
 The Apache license is another popular open source license. Much like the GPL license, Apache requires distributors to include a copy of the license and copyright notice, as well as document significant changes made to software code. Additionally, it allows for commercial use, private, use, and patent grants in the same manner as GPL. There are three main points where the two licenses diverge, however. Apache does not explicitly require the disclosure of the original source code, but does allow for sublicensing. These two stipulations are reverse of GPL. Apache does specify on one key area that GPL does not focus on: trademarks. Under Apache licensing, trademarks such as names and logos may not be used in relation to the distributed software.
