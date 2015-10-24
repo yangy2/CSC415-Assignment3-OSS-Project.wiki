@@ -52,7 +52,7 @@ To implement this, the NAO robot will be programmed using on their native OS: Na
 _4.2.1_	If the user identified as familiar with programming and asks for further help, the robot will switch to “newcomer-friendly” terminology.
 
 **Use Case Diagram**
-![](http://postimg.org/image/oggkbiu5l/)
+![http://postimg.org/image/oggkbiu5l/](http://postimg.org/image/oggkbiu5l/)
 
 
 **Open Source Licenses**
