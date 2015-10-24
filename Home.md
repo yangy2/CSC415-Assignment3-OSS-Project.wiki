@@ -19,41 +19,46 @@ To implement this, the NAO robot will be programmed using on their native OS: Na
 
 `1.	The robot will determine programming language to give tutorial in.`
 
-`_1.1_	If the user is using Naoqi, the robot will give the tutorial in Naoqi.`
+` 1.1 	If the user is using Naoqi, the robot will give the tutorial in Naoqi.`
 
-`_1.2_	If the user is using Python, the robot will give the tutorial in Python.`
+` 1.2 	If the user is using Python, the robot will give the tutorial in Python.`
 
-`_1.3_	If the user is using C++, the robot will give the tutorial in C++.`
+` 1.3	If the user is using C++, the robot will give the tutorial in C++.`
 
-`_1.4_	If the user is using Java, the robot will give the tutorial in Java.`
+` 1.4	If the user is using Java, the robot will give the tutorial in Java.`
 
 `2.	The robot will determine user familiarity with programming.`
 
-`_2.1_	If the user identifies as new to programming, the robot will use “newcomer-friendly” terminology.`
+` 2.1	If the user identifies as new to programming, the robot will use “newcomer-friendly” terminology.`
 
-`_2.2_	If the user identifies as familiar with programing, the robot will use programming based terminology.`
+` 2.2	If the user identifies as familiar with programing, the robot will use programming based terminology.`
 
 `3.	The robot will offer tutorials to teach.`
 
-`_3.1_	If the user selects the speech tutorial, the robot will give the speech tutorial.`
+` 3.1	If the user selects the speech tutorial, the robot will give the speech tutorial.`
 
-`_3.2_	If the user selects the movement tutorial, the robot will give the movement tutorial.`
+` 3.2	If the user selects the movement tutorial, the robot will give the movement tutorial.`
 
 `4.	During the tutorial, the robot will dictate a step to the user.`
 
-`_4.1_	If the user completes the step, the robot will check the rest of the tutorial.`
+` 4.1	If the user completes the step, the robot will check the rest of the tutorial.`
 
-`_4.1.1_	If there is another step, the robot will give the next step.`
+`   4.1.1	If there is another step, the robot will give the next step.`
 
-`_4.1.2_	If there is not another step, the tutorial is complete.`
+`   4.1.2 	If there is not another step, the tutorial is complete.`
 
-`_4.2_	If the user does not complete the step, the robot will offer tips or suggestions.`
+` 4.2 	If the user does not complete the step, the robot will offer tips or suggestions.`
 
-_4.2.1_	If the user identified as familiar with programming and asks for further help, the robot will switch to “newcomer-friendly” terminology.
+    4.2.1        If the user identified as familiar with programming and asks for further help, the robot will switch to “newcomer-friendly” terminology.
 
 **Use Case Diagram**
-![http://postimg.org/image/oggkbiu5l/](http://postimg.org/image/oggkbiu5l/)
+![](http://s4.postimg.org/4luipeey5/Use_Case.png)
 
+**Design Class Diagram**
+
+**System State Chart**
+
+*Algorithm State Chart**
 
 **Open Source Licenses**
 
