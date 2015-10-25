@@ -61,7 +61,7 @@ To implement this, the NAO robot will be programmed using on their native OS: Na
 ![](http://s14.postimg.org/r3saxch41/System_Case.png)
 
 **Algorithm State Chart**
-![](http://s27.postimg.org/yacb390ub/Algorithm_Case.png)
+![](http://i57.tinypic.com/2v8jp03.png)
 
 **Open Source Licenses**
 
