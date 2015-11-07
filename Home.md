@@ -72,3 +72,22 @@ The Apache license is another popular open source license. Much like the GPL lic
 In relation to these two licenses, the MIT license is much more lax in terms of requirements. The only thing mandatory is the inclusion of the license and copyright notice, just like GPL and Apache. MIT does not require source code disclosure or documentation of changes. It does not concern itself with patent rights like the other two either. Like GPL, though, MIT prevents licenses holders from being held liable for damages wrought by sharing the software. 
 
 It is apparent these three licenses share similarities, though are suited for different projects. The Apache license appears ideal for large projects that may need to be protected from proprietary incursions with other companies, hence the ban on trademarks. This makes it unsuitable for this project proposal, however, since the code is specialized for NAO robots, which they and their manufacturer may need to be appropriately credited. The MIT license resides near the opposite end of the spectrum, dictating almost no other requirements other than the basic guidelines most other licenses follow. It is very permissive and would match smaller scale projects or those that are fairly insignificant or harmless such that they would not need much legal documentation. The GPL is functionally more restrictive, similar to Apache. The need to disclose the source and state changes indicates that it would be desirable for a project that will be continued to be worked on after distribution. This allows for the original author, who is still working on the software, to be properly credited and to differentiate his or her work from other derived works due to the documented changes. For these reasons, GPL is the selected license for this project, as even after sharing source code for it, it likely for this project to resume work. MIT is a bit too unrestricted while Apache forbids references to trademarks, which is incompatible with the proposal.
+
+**How to Install Application:**
+
+Python files utilize Aldebaran's Naoqi OS Modules. They can be found at: https://community.aldebaran.com/en/resources/software
+
+Program was written using IDLE Python editor on Python 2.7.10. Both can be found at: https://www.python.org/downloads
+
+For Windows, please download Python 2.7.10. Then download the Python Naoqi SDK under the Python 2.7.10 directory.
+
+For Mac, please download the Python Naoqi SDK and set the environment variables PYTHONPATH and DYLD_LIBRARY_PATH to /path/to/python-sdk
+
+For Linux, please download Python 2.7.10. Then download the Python Naoqi SDK under the Python 2.7.10 directory and set the environment variable PYTHONPATH to /path/to/python-sdk
+
+For more information on installation requirements, visit: http://doc.aldebaran.com/2-1/dev/python/install_guide.html
+
+**How to Run Application:**
+
+The application is designed to run on NAO robots. Have a NAO robot active and obtain its IP address. This can be done be pressing its chest button once. In all files under the "Lesson" folder, you will need to modify the constant "NAO_IP" to the IP address of the robot you will be using. Once done, you may run the application. It is recommended to disable Autonomous Life mode by pressing the chest button twice. Operation utilizes NAO's tactile head sensors.
+
