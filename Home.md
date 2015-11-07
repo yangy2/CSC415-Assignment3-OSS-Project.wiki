@@ -4,11 +4,11 @@ Yilin Yang
 
 **Project Proposal**
 
-This project has elected Option 2 as the project type of choice; to design and implement a computational solution to a perceived problem. The identified problem is the knowledge of programming for humanoid robots, or perhaps more appropriately, the lack of it. While computer programming has steadily consolidated itself as a well-known and reputable field, the general awareness and number of capable programmers for robotics is still fairly lacking and infant. Despite the incalculable benefits and revolutionary technologies that could emerge from greater understanding of such skills, humanoid robotic programming is still a field that is growing below potential. 
-
+This project has elected Option 2 as the project type of choice; to design and implement a computational solution to a perceived problem. The identified problem is the knowledge of programming for humanoid robots, or perhaps more appropriately, the lack of it. While computer programming has consolidated itself as a well-known and reputable field, the general awareness and number of capable programmers for robotics is still fairly lacking and infant. Despite the incalculable benefits and revolutionary technologies that could emerge from greater understanding of such skills, humanoid robotic programming is still a field that is growing below potential. 
 This project intends to facilitate interest and study in this subject by developing a novel, educational application to teach keen programmers, engineers, and other enthusiasts the basics of how to program a small humanoid robot. The goal is to reduce barriers in entry to programming to encourage participation and enthusiasm. Specifically, this application to teach people how to code for a robot will be implemented on a robot. The NAO robot from Aldebaran has been selected as the candidate of choice for implementing such application. NAO is a programmable humanoid robot that is able to enact professional and commercially developed applications as well as operate semi-autonomously, making it a popular subject for research. 
 
-To implement this, the NAO robot will be programmed using on their native OS: Naoqi. This proposed application plans to teach users a basic tutorial in programming the robot through several languages, including through Choregraphe, a development tool provided by Aldebaran specifically for NAO. One anticipated challenge is the translation of Naoqi programming into multiple different languages, which will be something new to learn. Although ideally the tutorial would accommodate all languages compatible with NAO, time restrictions may potentially reduce this number. As a bare minimum, it is planned to develop the tutorial to teach users how to program using Choregraphe and at least one other common language. Consequentially, this tutorial itself will be coded using Choregraphe and the other common languages able to be supported in time. 
+To implement this, the NAO robot will be programmed using their native OS: Naoqi. This proposed application plans to teach users a basic tutorial in programming the robot through Python. One anticipated challenge is the translation of Naoqi programming into a different language, which will be something new to learn. Although ideally the tutorial would accommodate all languages compatible with NAO, time restrictions may potentially reduce this number. The specific contents of the tutorial will draw from documentation provided by Aldebaran as well as some original content. Exercises will include demonstrating how to program movements for the robot as well as speech synthesis.
+
 
 
 
@@ -17,39 +17,15 @@ To implement this, the NAO robot will be programmed using on their native OS: Na
 
 **Proposed Algorithm**
 
-`1.	The robot will determine programming language to give tutorial in.`
+* 1.	The robot will offer tutorials to teach.
+* * A.	If the user selects the speech tutorial, the robot will give the speech tutorial.
+* * B.	If the user selects the movement tutorial, the robot will give the movement tutorial.
+* 2.	During the tutorial, the robot will dictate a step to the user.
+* * A.	If the user completes the step, the robot will check the rest of the tutorial.
+* * * I.	If there is another step, the robot will give the next step.
+* * * II.	If there is not another step, the tutorial is complete.
+* * B.	If the user does not complete the step, the robot will repeat the step’s instructions.
 
-` -1.1 	If the user is using Naoqi, the robot will give the tutorial in Naoqi.`
-
-` -1.2 	If the user is using Python, the robot will give the tutorial in Python.`
-
-` -1.3	If the user is using C++, the robot will give the tutorial in C++.`
-
-` -1.4	If the user is using Java, the robot will give the tutorial in Java.`
-
-`2.	The robot will determine user familiarity with programming.`
-
-` -2.1	If the user identifies as new to programming, the robot will use “newcomer-friendly” terminology.`
-
-` -2.2	If the user identifies as familiar with programing, the robot will use programming based terminology.`
-
-`3.	The robot will offer tutorials to teach.`
-
-` -3.1	If the user selects the speech tutorial, the robot will give the speech tutorial.`
-
-` -3.2	If the user selects the movement tutorial, the robot will give the movement tutorial.`
-
-`4.	During the tutorial, the robot will dictate a step to the user.`
-
-` -4.1	If the user completes the step, the robot will check the rest of the tutorial.`
-
-`   --4.1.1	If there is another step, the robot will give the next step.`
-
-`   --4.1.2 	If there is not another step, the tutorial is complete.`
-
-` -4.2 	If the user does not complete the step, the robot will offer tips or suggestions.`
-
-    --4.2.1        If the user identified as familiar with programming and asks for further help, the robot will switch to “newcomer-friendly” terminology.
 
 **Use Case Diagram**
 ![](http://s4.postimg.org/4luipeey5/Use_Case.png)
