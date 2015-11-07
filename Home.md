@@ -31,14 +31,14 @@ To implement this, the NAO robot will be programmed using their native OS: Naoqi
 ![](http://i66.tinypic.com/sfbgqg.png)
 
 **Design Class Diagram**
-![](http://s16.postimg.org/xf28jxzol/Design_Case.png)
+![](http://i65.tinypic.com/b7z3x1.png)
 
 **System State Chart**
-![](http://s14.postimg.org/r3saxch41/System_Case.png)
+![](http://i68.tinypic.com/2vhykbl.png)
 
 **Algorithm State Chart**
 
-![](http://i57.tinypic.com/2v8jp03.png)
+![](http://i63.tinypic.com/33kpxyw.png)
 
 **Open Source Licenses**
 
