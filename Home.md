@@ -40,6 +40,10 @@ To implement this, the NAO robot will be programmed using their native OS: Naoqi
 
 ![](http://i63.tinypic.com/33kpxyw.png)
 
+**UI Mock Up**
+
+![](http://i64.tinypic.com/zxac5x.png)
+
 **Open Source Licenses**
 
 Several open source licenses exist to assist in legal distribution of released software. The most popular one, the GPL license, is strict on copyleft. It mandates that, in addition to including a copy of the license and copyright notice when distributing, access to source code must be permitted and any significant changes made to copies of the software must be documented and credited to the appropriate author. Beyond that, however, recipients are free to use the software in many ways, such as for commercial and private purposes, and to use it for patent applications. The main features restricted are liability and sublicensing. GPL licenses forbid holding the licenser responsible for damages incurred. Sublicenses may not be granted to anyone not included in the current license either. 
@@ -48,9 +52,6 @@ The Apache license is another popular open source license. Much like the GPL lic
 In relation to these two licenses, the MIT license is much more lax in terms of requirements. The only thing mandatory is the inclusion of the license and copyright notice, just like GPL and Apache. MIT does not require source code disclosure or documentation of changes. It does not concern itself with patent rights like the other two either. Like GPL, though, MIT prevents licenses holders from being held liable for damages wrought by sharing the software. 
 
 It is apparent these three licenses share similarities, though are suited for different projects. The Apache license appears ideal for large projects that may need to be protected from proprietary incursions with other companies, hence the ban on trademarks. This makes it unsuitable for this project proposal, however, since the code is specialized for NAO robots, which they and their manufacturer may need to be appropriately credited. The MIT license resides near the opposite end of the spectrum, dictating almost no other requirements other than the basic guidelines most other licenses follow. It is very permissive and would match smaller scale projects or those that are fairly insignificant or harmless such that they would not need much legal documentation. The GPL is functionally more restrictive, similar to Apache. The need to disclose the source and state changes indicates that it would be desirable for a project that will be continued to be worked on after distribution. This allows for the original author, who is still working on the software, to be properly credited and to differentiate his or her work from other derived works due to the documented changes. For these reasons, GPL is the selected license for this project, as even after sharing source code for it, it likely for this project to resume work. MIT is a bit too unrestricted while Apache forbids references to trademarks, which is incompatible with the proposal.
-
-**UI Mock Up**
-
 
 
 **How to Install Application:**
